@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Family Packing List</title>
+<meta name="description" content="A family packing list for a 4-day, 3-night trip. Check off items, edit lists and print.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8E%92%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<h1>Family packing list</h1>
+<p class="sub">4 days / 3 nights. Tap to check off; progress saves on this device.</p>
+<div class="tabs" role="tablist" id="tabs"></div>
+<div class="bar"><i id="fill"></i></div>
+<div id="view"></div>
+<div class="foot"><button class="btn" id="reset">Clear all checkmarks</button><button class="btn" id="restore">Restore removed items</button><button class="btn" onclick="window.print()">Print</button></div>
+</main>
+<div id="printview"></div>
+<script src="script.js"></script>
+</body>
+</html>
